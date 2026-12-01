@@ -1,13 +1,13 @@
 ## Hi there 👋
 
-I am a Techtorium and AUT graduate in computer science and software development.
+I'm Bailey Thorp, a Techtorium and AUT graduate in computer science and software development.
 
 ### Projects
 
 - **[Wind Turbine Monitoring System](https://github.com/palpapig/COMP702-WindTurbine)** - AUT Capstone R&D Project. Determining wind turbine health and efficiency using machine learning. I was Scrum Master of the Agile group project. React, C#, windows services, scikit-learn (Python), Supabase, EF Core
 
 - **[Makerspace Tool Booking System](https://github.com/RupertGuppy03/makerspace-booking-system)** - AUT group project. A website for both users and staff of a makerspace to reserve and manage tools. Done as an exercise in using a testing framework to ensure software quality and integrating AI into the software development workflow. C#, ASP.NET, React, MSTest, Supabase (auth and SQL)
-- 
+
 - **[Online Guitar Simulator](https://github.com/BaileyThorpTecht/L6SD_24T4_Capstone_MusicWebsite)** -  Techtorium group project. A website for playing guitar chords or series of chords without the need for music theory or a physical guitar. HTML, JavaScript, Django (Python)
 
 <!--
